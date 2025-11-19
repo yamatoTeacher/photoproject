@@ -1,0 +1,24 @@
+<!-- 
+現場の開発では下記のように部品に分けて制作することが多いです。 
+現場では複数人での開発になるので細かく分けると◎
+-->
+
+
+<!-- ベーステンプレートを適用する -->
+{% extends 'base.html' %}
+
+<!-- ヘッダー情報のページタイトルを設定する -->
+{% block title %}Photo Gallery{% endblock %}
+
+      {% block contents %}
+      
+      <!-- タイトルテンプレートの組み込み -->
+      {% include "photos_title.html" %}
+
+      <!-- 投稿一覧テンプレートの組み込み -->
+      {% include "photos_list.html" %}
+      
+      <!-- ページネーションの組み込み -->
+      {% include "pagination.html" %}
+      
+      {% endblock %}
